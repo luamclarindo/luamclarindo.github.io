@@ -43,6 +43,11 @@ author_profile: true
 .hypercuica-page figure { margin: 1.4em 0; }
 .hypercuica-page figcaption { color: #666; font-size: .82em; margin-top: .4em; }
 .hypercuica-page .creative-item { margin: 1.6em 0 2em; }
+.hypercuica-page .systems-index { margin: .8em 0 1.8em; }
+.hypercuica-page .systems-index ul { columns: 2; column-gap: 2em; margin: 0; padding-left: 1.2em; }
+.hypercuica-page .systems-index li { break-inside: avoid; margin: .28em 0; }
+.hypercuica-page .back-to-top { text-align: right; font-size: .82em; margin: -.5em 0 1.8em; }
+@media (max-width: 600px) { .hypercuica-page .systems-index ul { columns: 1; } }
 @media (max-width: 600px) {
   .hypercuica-page table { display: block; overflow-x: auto; }
   .hypercuica-page .chain { justify-content: flex-start; }
@@ -72,7 +77,7 @@ author_profile: true
 .hypercuica-page .gesture-figure figcaption{text-align:center}
 </style>
 
-<div class="hypercuica-page">
+<div class="hypercuica-page" id="top">
 
 <h2>Hypercuíca: an augmented Afro-Brazilian friction drum</h2>
 
@@ -103,6 +108,17 @@ author_profile: true
 <p>My experiments with the cuíca began well before the PhD, as did my interest in making music with computers. Some of my earliest encounters with computer music were playful and exploratory: <em>Mario Paint</em>, Windows Sound Recorder (Gravador de som), and composing experimental pieces with Noteworthy Composer. These experiences gradually developed into processing acoustic sounds and improvising with Ableton Live. Working with acoustic instruments and live electronics was already part of my practice before the doctoral project.</p>
 <p><a href="https://www.youtube.com/watch?v=5YgrqyfWa70" target="_blank" rel="noopener">Watch an early cuíca and Ableton Live experiment (2020)</a>. Recorded in 2020, this video documents an approach to processing and improvising with the acoustic instrument, before Hypercuíca was born.</p>
 <h2>Systems designed so far</h2>
+<nav class="systems-index" id="systems-index" aria-label="Systems index">
+  <ul>
+    <li><a href="#system-0">System 0 — MIDI controller and Ableton Live</a></li>
+    <li><a href="#system-1">System 1 — Novation controller, footswitch and phone light</a></li>
+    <li><a href="#system-2">System 2 — The defense patch</a></li>
+    <li><a href="#system-3">System 3 — The NIME mapping</a></li>
+    <li><a href="#system-4">System 4 — Frictionary</a></li>
+    <li><a href="#system-5">System 5 — Flowfal + Somax2</a></li>
+    <li><a href="#system-6">System 6 — MFCC-based visual mapping</a></li>
+  </ul>
+</nav>
 
 <section id="system-0">
 <p class="system-kicker">System 0 · Before the PhD</p>
@@ -119,6 +135,7 @@ author_profile: true
   <p class="video-caption">8 June 2024 · Espacio Lahipoteca, Madrid · Organised by Raras Musicas Madrid.</p>
 </div>
 </section>
+<p class="back-to-top"><a href="#top">↑ Back to top</a></p>
 
 <section id="system-1">
 <p class="system-kicker">System 1 · With Test Death, Bragança</p>
@@ -134,6 +151,7 @@ author_profile: true
   <p class="video-caption">Light sensor, plugdata and experiments connecting sensor data with sound and audiovisual processing, including explorations with TouchDesigner.</p>
 </div>
 </section>
+<p class="back-to-top"><a href="#top">↑ Back to top</a></p>
 
 <h2>Gesture vocabulary</h2>
 <p>From System 2 onwards, a smartphone attached to the cuíca provides motion data. Two axes are used: up/down tilt and left/right rotation. Continuous mappings respond across a range of movement; toggles are triggered when a gesture reaches a threshold or an extreme. The exact functions and thresholds vary between configurations.</p>
@@ -159,6 +177,7 @@ author_profile: true
   <p class="video-caption">Performance at the doctoral project defense, University of Aveiro, 2025.</p>
 </div>
 </section>
+<p class="back-to-top"><a href="#top">↑ Back to top</a></p>
 
 <section id="system-3">
 <p class="system-kicker">System 3 · NIME 2026</p>
@@ -187,6 +206,7 @@ author_profile: true
 </div>
 <p>The NIME mapping was also used in the first part of <a href="https://www.youtube.com/watch?v=6rxqDa6LD-8&amp;t=558s" target="_blank" rel="noopener">Play Talk Play with Rodrigo Constanzo</a>; in the second, the cuíca was played only through Rodrigo Constanzo's piezo microphones.</p>
 </section>
+<p class="back-to-top"><a href="#top">↑ Back to top</a></p>
 
 <section id="system-4">
 <p class="system-kicker">System 4 · Frictionary · Intermediartes 2026</p>
@@ -201,6 +221,7 @@ author_profile: true
   <p class="video-caption">Surprise · improvisation session exploring the Frictionary system.</p>
 </div>
 </section>
+<p class="back-to-top"><a href="#top">↑ Back to top</a></p>
 
 <section id="system-5">
 <p class="system-kicker">System 5 · Flowfal + Somax2</p>
@@ -218,6 +239,7 @@ author_profile: true
   <p class="video-caption">Artistic Residency of our PhD course in Alta Vila, Águeda, October 2026.</p>
 </div>
 </section>
+<p class="back-to-top"><a href="#top">↑ Back to top</a></p>
 
 <div class="table-wrap"><table><thead><tr><th>Flowfal</th><th>Parameter</th><th>Range</th><th>Type</th></tr></thead><tbody><tr><td>Roll (wrap 180, −45° → +45°)</td><td>Reverb · Decay</td><td>0 → 100 %</td><td>continuous</td></tr><tr><td>Roll (wrap 180, −45° → +45°)</td><td>Reverb · Dry/Wet (two instances)</td><td>0 → 100 % and 26 → 82 %</td><td>continuous</td></tr><tr><td>Roll (wrap 180, −45° → +45°)</td><td>Track Panning (two controls)</td><td>26 → 81 % and 74 → 27 %</td><td>continuous</td></tr><tr><td>Pitch</td><td>Somax2 · Prob</td><td>0 → 100 %</td><td>continuous</td></tr></tbody></table></div>
 
@@ -250,6 +272,7 @@ author_profile: true
   <p class="video-caption">System 6 — audiovisual improvisation with cuíca, Somax2 and TouchDesigner.</p>
 </div>
 </section>
+<p class="back-to-top"><a href="#top">↑ Back to top</a></p>
 
 <h2>Creative explorations</h2>
 <div class="creative-item">
