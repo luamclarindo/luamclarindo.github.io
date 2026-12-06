@@ -221,6 +221,36 @@ author_profile: true
 
 <div class="table-wrap"><table><thead><tr><th>Flowfal</th><th>Parameter</th><th>Range</th><th>Type</th></tr></thead><tbody><tr><td>Roll (wrap 180, −45° → +45°)</td><td>Reverb · Decay</td><td>0 → 100 %</td><td>continuous</td></tr><tr><td>Roll (wrap 180, −45° → +45°)</td><td>Reverb · Dry/Wet (two instances)</td><td>0 → 100 % and 26 → 82 %</td><td>continuous</td></tr><tr><td>Roll (wrap 180, −45° → +45°)</td><td>Track Panning (two controls)</td><td>26 → 81 % and 74 → 27 %</td><td>continuous</td></tr><tr><td>Pitch</td><td>Somax2 · Prob</td><td>0 → 100 %</td><td>continuous</td></tr></tbody></table></div>
 
+
+<section id="system-6">
+<p class="system-kicker">System 6 · Audiovisual interaction · 2026</p>
+<h3>MFCC-based visual mapping and audiovisual co-improvisation</h3>
+<p class="system-subtitle">FluCoMa in Max for Live → TDAbleton → TouchDesigner · Flowfal + Somax2</p>
+<p>This configuration extends the Flowfal and Somax2 setup into the visual domain. The live cuíca and the machine co-improviser contribute to a shared audiovisual environment, with their audio features controlling separate visual processing chains in real time. A webcam image is processed in TouchDesigner, where the visual transformations respond to the timbral characteristics of the two Somax2 tracks.</p>
+<p>In Max for Live, FluCoMa's MFCC analysis extracts four coefficients from each audio stream. A custom device scales these values and exposes them as four continuously changing controls. TDAbleton sends the control values directly to TouchDesigner, avoiding the need to route each parameter manually through OSC. In TouchDesigner, the Player's MFCC values control an HSV Adjust operator, while the Influencer's values control a Level operator. The two processed image streams are combined using a Composite operator in Multiply mode.</p>
+<figure class="hc-figure" aria-labelledby="hc-s6-caption"><svg viewBox="0 0 960 285" role="img" aria-labelledby="hc-s6-title hc-s6-desc" xmlns="http://www.w3.org/2000/svg"><title id="hc-s6-title">System 6 — audio features mapped to visual processing and back to sound</title><desc id="hc-s6-desc">The Player and Influencer audio streams are analysed by FluCoMa in Max for Live. MFCC controls pass through TDAbleton to separate TouchDesigner visual chains, which are combined and feed colour information back to Somax2 effects.</desc><defs><marker id="hc-s6-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" class="hc-arrowhead"/></marker></defs>
+<g><rect class="hc-node" x="15" y="24" width="205" height="82" rx="10" fill="none" stroke="currentColor"/><text class="hc-label" x="30" y="53">Somax2 audio</text><text class="hc-detail" x="30" y="78">Player · Influencer</text></g>
+<path class="hc-arrow" d="M220 65 L270 65" marker-end="url(#hc-s6-arrow)"/>
+<g><rect class="hc-node" x="275" y="24" width="205" height="82" rx="10" fill="none" stroke="currentColor"/><text class="hc-label" x="290" y="53">FluCoMa / M4L</text><text class="hc-detail" x="290" y="78">MFCC · four controls each</text></g>
+<path class="hc-arrow" d="M480 65 L530 65" marker-end="url(#hc-s6-arrow)"/>
+<g><rect class="hc-node" x="535" y="24" width="155" height="82" rx="10" fill="none" stroke="currentColor"/><text class="hc-label" x="550" y="53">TDAbleton</text><text class="hc-detail" x="550" y="78">Parameter link</text></g>
+<path class="hc-arrow" d="M690 65 L740 65" marker-end="url(#hc-s6-arrow)"/>
+<g><rect class="hc-node" x="745" y="8" width="200" height="112" rx="10" fill="none" stroke="currentColor"/><text class="hc-label" x="760" y="37">TouchDesigner</text><text class="hc-detail" x="760" y="62">Player → HSV Adjust</text><text class="hc-detail" x="760" y="87">Influencer → Level</text></g>
+<g><rect class="hc-node" x="535" y="166" width="205" height="82" rx="10" fill="none" stroke="currentColor"/><text class="hc-label" x="550" y="195">Composite</text><text class="hc-detail" x="550" y="220">Multiply · visual output</text></g>
+<path class="hc-arrow" d="M845 120 L845 207 L740 207" marker-end="url(#hc-s6-arrow)"/>
+<g><rect class="hc-node" x="275" y="166" width="205" height="82" rx="10" fill="none" stroke="currentColor"/><text class="hc-label" x="290" y="195">Somax2 effects</text><text class="hc-detail" x="290" y="220">Reverb · Drive</text></g>
+<path class="hc-arrow" d="M535 207 L480 207" marker-end="url(#hc-s6-arrow)"/>
+<text class="hc-detail" x="15" y="195">Visual colour data</text><path class="hc-arrow" d="M275 207 L220 207" marker-end="url(#hc-s6-arrow)"/>
+<text class="hc-detail" x="15" y="230">Feedback to agent audio</text>
+</svg><figcaption id="hc-s6-caption">System 6 — MFCC analysis links the Player and Influencer audio streams to separate visual processes; the resulting colours also modulate the agent's sound.</figcaption></figure>
+<p>The visual system is also part of the performance interaction. The cuíca's motion controls sound processing and the agent's participation probability. With the instrument near its central position, the sound remains relatively restrained, with a small amount of reverb. Rotating to the left introduces more radical processing, including Redux and Shifter; rotating to the right increases reverb and decay, producing longer tails. Tilting the cuíca upwards increases saturation and the probability of Somax2 participating.</p>
+<p>A further feedback layer connects the visual and sonic domains: colour information from the resulting video modulates the reverb and drive applied to the Somax2 output. The visual output therefore does not simply respond to the music; it also becomes a source of control for the machine co-improviser. The configuration brings together timbral analysis, bodily gesture, visual transformation and agent-based improvisation in a reciprocal audiovisual system.</p>
+<div class="video">
+  <div class="video-frame"><iframe src="https://www.youtube.com/embed/kjQDGd4KY_I" title="Hypercuíca — audiovisual interaction with Somax2 and TouchDesigner" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+  <p class="video-caption">System 6 — audiovisual improvisation with cuíca, Somax2 and TouchDesigner.</p>
+</div>
+</section>
+
 <h2>Creative explorations</h2>
 <div class="creative-item">
 <h3>Live cuíca improvisation and real-time effect randomization</h3>
