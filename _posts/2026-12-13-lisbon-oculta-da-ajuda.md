@@ -11,7 +11,7 @@ tags:
 
 I am coming back from Lisbon with a heart full of emotion. Some experiences stay with us not only because of what we hear or see, but because of the people, the energy, and the sense of being part of something meaningful.
 
-Taking part in the movement around **Oculta da Ajuda** was truly special. I loved the space: its atmosphere, its openness, and the way it brings people together around listening, experimentation, and artistic exchange. It is an inspiring place, and I felt genuinely happy to be there and to contribute, even in a small way, to what is happening.
+I was genuinely impressed by **Oculta da Ajuda**. I loved the space, its atmosphere, and its openness to listening, experimentation, and artistic exchange. It is inspiring to encounter a place that creates room for different artistic practices and brings people together through sound and shared experiences. The whole environment made a strong impression on me.
 
 I am grateful for the invitation, for the encounters, and for everyone who makes this kind of independent cultural movement possible. Moments like this remind me why I keep making music, researching, performing, and looking for spaces where different practices and people can meet.
 
